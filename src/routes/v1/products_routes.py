@@ -3,7 +3,7 @@ from src.models.products import Products
 from src.models.users import Role  # NCFC: roles used by role_required
 from src.utils.auth import token_required, role_required  # NCFC: role_required added
 
-products_bp = Blueprint('products_v1', __name__, url_prefix='/api/v1')
+products_bp = Blueprint('products_v1', __name__)
 
 @products_bp.route('/products', methods=['GET'])
 @token_required  # NCFC: requires a valid token
